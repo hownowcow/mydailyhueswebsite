@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'MDH_THEME_VERSION', '1.0.0' );
+define( 'MDH_THEME_VERSION', '1.0.1' );
 
 function mdh_theme_setup() {
 	add_theme_support( 'title-tag' );
